@@ -1,0 +1,9 @@
+<?php
+// Configuration parameters for local and hosting environments
+define('DB_HOST', 'YOUR_DB_HOST');
+define('DB_USER', 'YOUR_DB_USER');
+define('DB_PASS', 'YOUR_DB_PASS');
+define('DB_NAME', 'YOUR_DB_NAME');
+define('BASE_URL', 'https://yourdomain.com'); // Public web URL pointing to public/ directory
+define('APP_NAME', 'Sistem Peminjaman & Inventaris');
+define('MAX_LOAN_ITEMS', 5); // Limit to max 5 items in total per user at any time
